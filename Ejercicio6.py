@@ -1,0 +1,1 @@
+f = open("nombres.txt", "r")
